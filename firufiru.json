@@ -1,0 +1,1390 @@
+{
+  "categorias": [
+    {
+      "id": "argentina",
+      "nombre_categoria": "Argentina",
+      "canales_categoria": [
+        {
+          "id": "el_trece_hd_copia",
+          "nombre_canal": "el trece HD",
+          "url_logo": "https://i.postimg.cc/5NYnLbSz/e7a2fa81-864b-45b3-9acc-733cbb259e76.jpg",
+          "url_stream": "http://45.5.151.251:8000/play/a009/index.m3u8"
+        },
+        {
+          "id": "el_trece_hd",
+          "nombre_canal": "el trece HD op 2",
+          "url_logo": "https://i.postimg.cc/5NYnLbSz/e7a2fa81-864b-45b3-9acc-733cbb259e76.jpg",
+          "url_stream": "http://200.219.40.1:8000/play/a0bg/index.m3u8"
+        },
+        {
+          "id": "telefe_hd",
+          "nombre_canal": "Telefe HD",
+          "url_logo": "https://i.postimg.cc/mrwwBDBv/unnamed.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a08a/index.m3u8"
+        },
+        {
+          "id": "a24",
+          "nombre_canal": "A24",
+          "url_logo": "https://i.postimg.cc/Hxv98hJ3/UOM8o0s-QDLs-Wks-De.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a05u/index.m3u8"
+        },
+        {
+          "id": "c5n",
+          "nombre_canal": "C5N",
+          "url_logo": "https://i.postimg.cc/dtyjDnJm/channels4-profile.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a05v/index.m3u8"
+        },
+        {
+          "id": "tn_hd",
+          "nombre_canal": "TN HD",
+          "url_logo": "https://i.postimg.cc/6QYdFmhw/hq720.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a097/index.m3u8"
+        },
+        {
+          "id": "el_nueve_hd",
+          "nombre_canal": "el nueve HD",
+          "url_logo": "https://i.postimg.cc/02YZcZh5/el-nueve-1976875.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a08k/index.m3u8"
+        },
+        {
+          "id": "america_tv_hd",
+          "nombre_canal": "America TV HD",
+          "url_logo": "https://i.postimg.cc/KYRPS5pM/hqdefault.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a094/index.m3u8"
+        },
+        {
+          "id": "tv_publica_hd",
+          "nombre_canal": "TV Publica HD",
+          "url_logo": "https://i.postimg.cc/zX8TXNP5/tv-publica-1777165.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a095/index.m3u8"
+        },
+        {
+          "id": "ln_plus",
+          "nombre_canal": "La Nacion TV",
+          "url_logo": "https://i.postimg.cc/3w4vbxWj/maxresdefault.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a05y/index.m3u8"
+        },
+        {
+          "id": "cronica_tv",
+          "nombre_canal": "Crónica",
+          "url_logo": "https://i.postimg.cc/QNkWzPNz/15fe024cb705f293387cec4957731eb5.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a05w/index.m3u8"
+        },
+        {
+          "id": "canal_26",
+          "nombre_canal": "26TV",
+          "url_logo": "https://i.postimg.cc/N06g03nq/images.png",
+          "url_stream": "http://201.217.247.165:8000/play/a05x/index.m3u8"
+        },
+        {
+          "id": "canal_rural",
+          "nombre_canal": "Rural",
+          "url_logo": "https://i.postimg.cc/6q3wYypt/channels4-profile-1.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a06k/index.m3u8"
+        },
+        {
+          "id": "cine_ar",
+          "nombre_canal": "Cine.AR",
+          "url_logo": "https://i.postimg.cc/XYFWHM4G/unnamed-1.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a069/index.m3u8"
+        },
+        {
+          "id": "magazine",
+          "nombre_canal": "ciudad magazine",
+          "url_logo": "https://i.postimg.cc/s2ykTvTq/sddefault-1.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a06m/index.m3u8"
+        },
+        {
+          "id": "volver",
+          "nombre_canal": "Volver",
+          "url_logo": "https://i.postimg.cc/L6GR34KF/images.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a066/index.m3u8"
+        },
+        {
+          "id": "argentinisima",
+          "nombre_canal": "ARGENTINISIMA",
+          "url_logo": "https://i.postimg.cc/XJx4fw3s/sddefault.jpg",
+          "url_stream": "http://190.104.67.178:234/play/a0cz/index.m3u8"
+        },
+        {
+          "id": "net_tv",
+          "nombre_canal": "Net TV",
+          "url_logo": "https://i.postimg.cc/8c9844Ym/images-1.png",
+          "url_stream": null
+        },
+        {
+          "id": "encuentro",
+          "nombre_canal": "Encuentro",
+          "url_logo": "https://i.postimg.cc/0y1FNz1j/encuentro.jpg",
+          "url_stream": "http://45.5.151.251:8000/play/a00f/index.m3u8"
+        },
+        {
+          "id": "garage_tv",
+          "nombre_canal": "Garage TV",
+          "url_logo": "https://i.postimg.cc/7Z1cJqqV/59f1b1b576f8f-236x150.jpg",
+          "url_stream": "http://45.5.151.251:8000/play/a02d/index.m3u8"
+        },
+        {
+          "id": "dtv",
+          "nombre_canal": "DTV",
+          "url_logo": "https://i.postimg.cc/26yXtvhc/logo-DTV.webp",
+          "url_stream": "http://45.5.151.251:8000/play/a01q/index.m3u8"
+        },
+        {
+          "id": "caras_tv",
+          "nombre_canal": "Caras TV",
+          "url_logo": "https://i.postimg.cc/y8BKbQdL/65e5b81671634-838x390.jpg",
+          "url_stream": null
+        },
+        {
+          "id": "canal_9_link",
+          "nombre_canal": "CANAL 9 LINK",
+          "url_logo": null,
+          "url_stream": "http://201.217.246.177:8000/play/a0a1/index.m3u8"
+        },
+        {
+          "id": "canal_a",
+          "nombre_canal": "Canal a",
+          "url_logo": null,
+          "url_stream": "http://201.217.247.165:8000/play/a06d/index.m3u8"
+        },
+        {
+          "id": "canal_de_la_ciudad",
+          "nombre_canal": "Canal de la Ciudad",
+          "url_logo": null,
+          "url_stream": "http://181.13.112.203:8100/play/a06e/index.m3u8"
+        },
+        {
+          "id": "metro",
+          "nombre_canal": "Metro",
+          "url_logo": null,
+          "url_stream": "http://181.13.112.203:8100/play/a02g/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "deportes",
+      "nombre_categoria": "Deportes",
+      "canales_categoria": [
+        {
+          "id": "tnt_sports_hd_nuevo",
+          "nombre_canal": "TNT Sports HD",
+          "url_logo": "https://i.postimg.cc/fk4VF6qH/Be-Funky-design-1.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a06z/index.m3u8"
+        },
+        {
+          "id": "espn_premium_hd_nuevo",
+          "nombre_canal": "ESPN Premium HD",
+          "url_logo": "https://i.postimg.cc/PJDWPbBR/sddefault.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a086/index.m3u8"
+        },
+        {
+          "id": "directv_plus",
+          "nombre_canal": "Directv +",
+          "url_logo": "https://i.postimg.cc/mDDGjFBb/channels4-profile.jpg",
+          "url_stream": "http://38.199.6.1:17001/play/a0vx/index.m3u8"
+        },
+        {
+          "id": "tyc_sports_hd_nuevo",
+          "nombre_canal": "TyC Sports HD",
+          "url_logo": "https://i.postimg.cc/JnTr8MSP/channels4-profile.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a06x/index.m3u8"
+        },
+        {
+          "id": "espn_hd",
+          "nombre_canal": "ESPN HD",
+          "url_logo": "https://i.postimg.cc/k45x4x7L/espn.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a099/index.m3u8"
+        },
+        {
+          "id": "espn_2_hd_nuevo",
+          "nombre_canal": "ESPN 2 HD",
+          "url_logo": "https://i.postimg.cc/Kj6LJwty/espn-2.png",
+          "url_stream": "http://201.217.247.165:8000/play/a098/index.m3u8"
+        },
+        {
+          "id": "espn_3_hd_nuevo",
+          "nombre_canal": "ESPN 3 HD",
+          "url_logo": "https://i.postimg.cc/d1dD7s56/co-espn-3-hd-m.png",
+          "url_stream": "http://201.217.247.165:8000/play/a09a/index.m3u8"
+        },
+        {
+          "id": "espn_4_hd_nuevo",
+          "nombre_canal": "ESPN 4 HD",
+          "url_logo": "https://i.postimg.cc/kGmGK0Zm/17771812.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a084/index.m3u8"
+        },
+        {
+          "id": "espn_5_nuevo",
+          "nombre_canal": "ESPN 5",
+          "url_logo": "https://i.postimg.cc/Z5F3xfR1/espn-5.jpg",
+          "url_stream": "http://190.104.67.178:234/play/a0cx/index.m3u8"
+        },
+        {
+          "id": "espn_6_nuevo",
+          "nombre_canal": "ESPN 6",
+          "url_logo": "https://i.postimg.cc/KzVg8wqg/espn-6.jpg",
+          "url_stream": "http://190.104.67.36:234/play/a0nu/index.m3u8"
+        },
+        {
+          "id": "espn_7_nuevo",
+          "nombre_canal": "ESPN 7",
+          "url_logo": "https://i.postimg.cc/3xCfV591/espn-7.png",
+          "url_stream": "http://181.79.83.205:18000/play/a0hk/index.m3u8"
+        },
+        {
+          "id": "espn_eventos_hd",
+          "nombre_canal": "EVENTOS",
+          "url_logo": "https://i.postimg.cc/XY7Z20vN/mx-espn-hd-m.png",
+          "url_stream": "http://45.5.151.251:8000/play/a00j/index.m3u8"
+        },
+        {
+          "id": "fox_sports_hd_nuevo",
+          "nombre_canal": "Fox Sports HD",
+          "url_logo": "https://i.postimg.cc/8PTs5VMd/unnamed.png",
+          "url_stream": "http://201.217.247.165:8000/play/a085/index.m3u8"
+        },
+        {
+          "id": "fox_sports_2_hd_nuevo",
+          "nombre_canal": "Fox Sports 2 HD",
+          "url_logo": "https://i.postimg.cc/jS55HQ8L/b0af71c6-9667-4002-82bd-d901ab8a5380-m.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a09b/index.m3u8"
+        },
+        {
+          "id": "fox_sports_3_hd_nuevo",
+          "nombre_canal": "Fox Sports 3 HD",
+          "url_logo": "https://i.postimg.cc/9fwQSXH2/Fox-Sports-3-Argentina-2023-svg.png",
+          "url_stream": "http://201.217.247.165:8000/play/a06y/index.m3u8"
+        },
+        {
+          "id": "deportv_nuevo",
+          "nombre_canal": "DeporTV",
+          "url_logo": "https://i.postimg.cc/VNkghSJs/deport-tv.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a07f/index.m3u8"
+        },
+        {
+          "id": "win_sports_nuevo",
+          "nombre_canal": "Win sports",
+          "url_logo": "https://i.postimg.cc/RhKLtKDd/win-sports.png",
+          "url_stream": "http://181.79.84.66:8000/play/a0aj/index.m3u8"
+        },
+        {
+          "id": "america_sports_nuevo",
+          "nombre_canal": "AM Sports",
+          "url_logo": "https://i.postimg.cc/SxyfXX7L/america-sports.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a061/index.m3u8"
+        },
+        {
+          "id": "tigo_sports_hd_nuevo",
+          "nombre_canal": "Tigo Sports HD",
+          "url_logo": "https://i.postimg.cc/nzQ48qpx/tigo-sports.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a05i/index.m3u8"
+        },
+        {
+          "id": "tudn_nuevo",
+          "nombre_canal": "Tudn",
+          "url_logo": "https://i.postimg.cc/nr4qrZXw/tudn.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a07g/index.m3u8"
+        },
+        {
+          "id": "claro_sports_hd_nuevo",
+          "nombre_canal": "Claro Sports HD",
+          "url_logo": "https://i.postimg.cc/vHyWj1jR/claro-sports.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a01i/index.m3u8"
+        },
+        {
+          "id": "claro_sports_2_hd_nuevo",
+          "nombre_canal": "Claro Sports 2 HD",
+          "url_logo": "https://i.postimg.cc/DzSss1WG/claro-sports-2.png",
+          "url_stream": "http://181.78.49.113:9999/play/a01j/index.m3u8"
+        },
+        {
+          "id": "golf_channel_hd_existente",
+          "nombre_canal": "Golf Channel HD",
+          "url_logo": "https://i.postimg.cc/KjDgFNW6/golf-channel.png",
+          "url_stream": "http://181.78.49.113:9999/play/a03b/index.m3u8"
+        },
+        {
+          "id": "latin_america_sport_existente",
+          "nombre_canal": "Latin America Sport",
+          "url_logo": "https://i.postimg.cc/xTjXMLhd/latin-american-sports.png",
+          "url_stream": "http://181.78.49.113:9999/play/a049/index.m3u8"
+        },
+        {
+          "id": "pxtv_existente",
+          "nombre_canal": "PXTV",
+          "url_logo": "https://i.postimg.cc/BnXtw4q9/px-sports.png",
+          "url_stream": "http://181.78.49.113:9999/play/a048/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "pack_hbo",
+      "nombre_categoria": "Pack HBO",
+      "canales_categoria": [
+        {
+          "id": "hbo_hd",
+          "nombre_canal": "HBO",
+          "url_logo": "https://i.postimg.cc/rFLp7d1j/images.png",
+          "url_stream": "http://38.199.6.1:17001/play/a056/index.m3u8"
+        },
+        {
+          "id": "hbo_2",
+          "nombre_canal": "HBO 2",
+          "url_logo": "https://i.postimg.cc/NjdfypWC/hbo2.png",
+          "url_stream": "http://201.217.247.165:8000/play/a07o/index.m3u8"
+        },
+        {
+          "id": "hbo_xtreme",
+          "nombre_canal": "HBO Xtreme",
+          "url_logo": "https://i.postimg.cc/rmr8Pcz7/images-1.png",
+          "url_stream": "http://201.217.247.165:8000/play/a06g/index.m3u8"
+        },
+        {
+          "id": "hbo_family",
+          "nombre_canal": "HBO Family",
+          "url_logo": "https://i.postimg.cc/VsXf9YxC/images-2.png",
+          "url_stream": "http://201.217.247.165:8000/play/a07p/index.m3u8"
+        },
+        {
+          "id": "hbo_signature",
+          "nombre_canal": "HBO Signature",
+          "url_logo": "https://i.postimg.cc/yNJBDBhW/Hbo-signature.png",
+          "url_stream": "http://201.217.247.165:8000/play/a06h/index.m3u8"
+        },
+        {
+          "id": "hbo_mundi",
+          "nombre_canal": "HBO Mundi",
+          "url_logo": "https://i.postimg.cc/h48nz2m8/image.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a06f/index.m3u8"
+        },
+        {
+          "id": "hbo_plus",
+          "nombre_canal": "HBO Plus",
+          "url_logo": "https://i.postimg.cc/FsDQG1D7/ar-hbo-plus-este-m.png",
+          "url_stream": "http://201.217.247.165:8000/play/a07n/index.m3u8"
+        },
+        {
+          "id": "hbo_pop",
+          "nombre_canal": "HBO POP",
+          "url_logo": "https://i.postimg.cc/7YYWbX4G/hbo-pop.png",
+          "url_stream": "http://45.5.151.251:8000/play/a02q/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "pack_universal",
+      "nombre_categoria": "Pack Universal",
+      "canales_categoria": [
+        {
+          "id": "universal_crime",
+          "nombre_canal": "Universal Crime",
+          "url_logo": "https://i.postimg.cc/J75tZjDJ/D-NQ-NP-646271-MLU72875529723-112023-B.webp",
+          "url_stream": "http://45.5.151.251:8000/play/a034/index.m3u8"
+        },
+        {
+          "id": "universal_hd",
+          "nombre_canal": "Universal HD",
+          "url_logo": "https://i.postimg.cc/pLWLKM0R/unnamed.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a09i/index.m3u8"
+        },
+        {
+          "id": "universal_reality",
+          "nombre_canal": "Universal Reality",
+          "url_logo": "https://i.postimg.cc/XY4pxCvM/maxresdefault-2.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a05u/index.m3u8"
+        },
+        {
+          "id": "universal_premiere",
+          "nombre_canal": "Universal premiere",
+          "url_logo": "https://i.postimg.cc/xddqVVHt/maxresdefault-1.jpg",
+          "url_stream": "http://45.5.151.251:8000/play/a037/index.m3u8"
+        },
+        {
+          "id": "universal_comedy",
+          "nombre_canal": "Universal comedy",
+          "url_logo": "https://i.postimg.cc/bvFrzV98/maxresdefault.jpg",
+          "url_stream": "http://45.5.151.251:8000/play/a035/index.m3u8"
+        },
+        {
+          "id": "universal_cinema",
+          "nombre_canal": "Universal Cinema",
+          "url_logo": "https://i.postimg.cc/DZ9zGWNM/hq720.jpg",
+          "url_stream": "http://45.5.151.251:8000/play/a018/index.m3u8"
+        },
+        {
+          "id": "studio_universal",
+          "nombre_canal": "Studio Universal",
+          "url_logo": "https://i.postimg.cc/WbP3bkgD/channels4-profile.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a067/index.m3u8"
+        },
+        {
+          "id": "usa_network",
+          "nombre_canal": "USA Network",
+          "url_logo": null,
+          "url_stream": "http://201.217.247.165:8000/play/a068/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cultura",
+      "nombre_categoria": "Cultura",
+      "canales_categoria": [
+        {
+          "id": "history_channel",
+          "nombre_canal": "History Channel",
+          "url_logo": "https://i.postimg.cc/13ScmbGt/channels4-profile.jpg",
+          "url_stream": "http://45.5.151.251:8000/play/a02m/index.m3u8"
+        },
+        {
+          "id": "history_2",
+          "nombre_canal": "History 2",
+          "url_logo": "https://i.postimg.cc/CKPj41WB/ar-h2-m.png",
+          "url_stream": "http://201.217.247.165:8000/play/a06n/index.m3u8"
+        },
+        {
+          "id": "home_garden",
+          "nombre_canal": "HGTV",
+          "url_logo": "https://i.postimg.cc/x1Y9Lg6M/images.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a06o/index.m3u8"
+        },
+        {
+          "id": "discovery_channel",
+          "nombre_canal": "Discovery Channel HD",
+          "url_logo": "https://i.postimg.cc/VvMn1F5n/Discovery-channel.png",
+          "url_stream": "http://201.217.247.165:8000/play/a08g/index.m3u8"
+        },
+        {
+          "id": "discovery_science",
+          "nombre_canal": "Discovery Science",
+          "url_logo": "https://i.postimg.cc/fyZTt7Bx/Discovery-Science-LA-2011.png",
+          "url_stream": "http://201.217.247.165:8000/play/a06p/index.m3u8"
+        },
+        {
+          "id": "discovery_h&h",
+          "nombre_canal": "Discovery H&H HD",
+          "url_logo": "https://i.postimg.cc/DwDvd3xf/cl-discovery-home-and-health-hd-m.png",
+          "url_stream": "http://201.217.247.165:8000/play/a08f/index.m3u8"
+        },
+        {
+          "id": "discovery_id",
+          "nombre_canal": "Discovery ID",
+          "url_logo": "https://i.postimg.cc/90WCFmQb/Investigation-Discovery-Logo-2018.png",
+          "url_stream": "http://45.5.151.251:8000/play/a01y/index.m3u8"
+        },
+        {
+          "id": "discovery_turbo",
+          "nombre_canal": "Discovery Turbo",
+          "url_logo": "https://i.postimg.cc/K8TVwXZ8/channels4-profile-1.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a062/index.m3u8"
+        },
+        {
+          "id": "discovery_theater",
+          "nombre_canal": "Discovery Theater HD",
+          "url_logo": "https://i.postimg.cc/d3XHN6pC/hq720.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a074/index.m3u8"
+        },
+        {
+          "id": "discovery_tlc",
+          "nombre_canal": "Discovery TLC",
+          "url_logo": "https://i.postimg.cc/xCptqg0Z/image.jpg",
+          "url_stream": "http://45.5.151.251:8000/play/a020/index.m3u8"
+        },
+        {
+          "id": "discovery_world",
+          "nombre_canal": "Discovery World HD",
+          "url_logo": "https://i.postimg.cc/WpQxnbvH/Hn-discovery-world-hd-m.png",
+          "url_stream": "http://201.217.247.165:8000/play/a076/index.m3u8"
+        },
+        {
+          "id": "entertainment_television",
+          "nombre_canal": "E! Entertainment",
+          "url_logo": "https://i.postimg.cc/xjb4cDzy/nota-e-entertainment-television-lanza-una-aplicacin-para-estar-siempre-conectado.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a08z/index.m3u8"
+        },
+        {
+          "id": "animal_planet",
+          "nombre_canal": "Animal Planet",
+          "url_logo": "https://i.postimg.cc/fRWC76JP/2018-Animal-Planet-logo-svg.png",
+          "url_stream": "http://45.5.151.251:8000/play/a023/index.m3u8"
+        },
+        {
+          "id": "national_geographic_hd",
+          "nombre_canal": "Nat Geo HD",
+          "url_logo": "https://i.postimg.cc/W4C7vzXR/channels4-profile-2.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a09f/index.m3u8"
+        },
+        {
+          "id": "freetv_saber_mas",
+          "nombre_canal": "Freetv saber mas",
+          "url_logo": "https://i.postimg.cc/7LGgmDDK/images.jpg",
+          "url_stream": null
+        },
+        {
+          "id": "curiosity_channel",
+          "nombre_canal": "Curiosity channel",
+          "url_logo": "https://i.postimg.cc/Znc3C5F5/images-1.jpg",
+          "url_stream": null
+        },
+        {
+          "id": "love_nature",
+          "nombre_canal": "Love nature",
+          "url_logo": "https://i.postimg.cc/XqHJRGkd/channels4-profile-3.jpg",
+          "url_stream": null
+        },
+        {
+          "id": "el_gourmet",
+          "nombre_canal": "El Gourmet",
+          "url_logo": "https://i.postimg.cc/C1vS5ynV/la-comida-nos-hace-gourmet-horizontal-logo-medium-size.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a07u/index.m3u8"
+        },
+        {
+          "id": "food_network",
+          "nombre_canal": "Food Network",
+          "url_logo": "https://i.postimg.cc/1tY1Ppbm/Food-Network-logo-svg.png",
+          "url_stream": "http://45.5.151.251:8000/play/a01j/index.m3u8"
+        },
+        {
+          "id": "h2",
+          "nombre_canal": "H2",
+          "url_logo": "https://i.postimg.cc/CKPj41WB/ar-h2-m.png",
+          "url_stream": "http://181.78.49.113:9999/play/a042/index.m3u8"
+        },
+        {
+          "id": "sun_channel",
+          "nombre_canal": "Sun Channel",
+          "url_logo": "https://i.postimg.cc/C1z8V94X/sun-channel-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a044/index.m3u8"
+        },
+        {
+          "id": "the_history_channel_hd",
+          "nombre_canal": "The History Channel HD",
+          "url_logo": null,
+          "url_stream": "http://201.217.247.165:8000/play/a09g/index.m3u8"
+        },
+        {
+          "id": "a&e_hd",
+          "nombre_canal": "A&E HD",
+          "url_logo": null,
+          "url_stream": "http://201.217.247.165:8000/play/a09h/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cine_y_series",
+      "nombre_categoria": "Cine y Series",
+      "canales_categoria": [
+        {
+          "id": "amc",
+          "nombre_canal": "AMC",
+          "url_logo": "https://i.postimg.cc/tTC6cS10/amc.png",
+          "url_stream": "http://201.217.247.165:8000/play/a064/index.m3u8"
+        },
+        {
+          "id": "axn_hd",
+          "nombre_canal": "AXN HD",
+          "url_logo": "https://i.postimg.cc/XJmwyKvT/axn.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a09e/index.m3u8"
+        },
+        {
+          "id": "cinecanal_hd",
+          "nombre_canal": "Cinecanal HD",
+          "url_logo": "https://i.postimg.cc/B603ZkTy/cine-canal.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a089/index.m3u8"
+        },
+        {
+          "id": "cine_latino",
+          "nombre_canal": "Cine Latino",
+          "url_logo": "https://i.postimg.cc/CMr2m9Zg/cine-latino.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a06p/index.m3u8"
+        },
+        {
+          "id": "cinemax",
+          "nombre_canal": "Cinemax",
+          "url_logo": "https://i.postimg.cc/KvLdjJzh/cine-max.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a08r/index.m3u8"
+        },
+        {
+          "id": "comedy_central_hd",
+          "nombre_canal": "Comedy Central HD",
+          "url_logo": "https://i.postimg.cc/SxH2dQ4M/comedy-central.png",
+          "url_stream": "http://201.217.247.165:8000/play/a072/index.m3u8"
+        },
+        {
+          "id": "de_peliculas",
+          "nombre_canal": "DE PELICULAS",
+          "url_logo": "https://i.postimg.cc/TwfPNp4p/de-peliculas.png",
+          "url_stream": "http://181.78.49.113:9999/play/a06y/index.m3u8"
+        },
+        {
+          "id": "dhe",
+          "nombre_canal": "DHE",
+          "url_logo": "https://i.postimg.cc/65vNRBMS/dhe.png",
+          "url_stream": "http://181.78.49.113:9999/play/a01g/index.m3u8"
+        },
+        {
+          "id": "dhe_hd",
+          "nombre_canal": "DHE HD",
+          "url_logo": "https://i.postimg.cc/65vNRBMS/dhe.png",
+          "url_stream": "http://45.5.151.251:8000/play/a02l/index.m3u8"
+        },
+        {
+          "id": "distrito_comedia",
+          "nombre_canal": "DISTRITO COMEDIA",
+          "url_logo": "https://i.postimg.cc/2SY8SqCT/distrito-comedia.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a05k/index.m3u8"
+        },
+        {
+          "id": "euro_channel",
+          "nombre_canal": "EURO Channel",
+          "url_logo": "https://i.postimg.cc/C5CXPx9L/euro-channel.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a041/index.m3u8"
+        },
+        {
+          "id": "europa_hd",
+          "nombre_canal": "Europa Europa",
+          "url_logo": "https://i.postimg.cc/43r0Xcgx/europa.png",
+          "url_stream": "http://45.5.151.251:8000/play/a00y/index.m3u8"
+        },
+        {
+          "id": "fx_hd",
+          "nombre_canal": "FX HD",
+          "url_logo": "https://i.postimg.cc/FsRVnKMW/fx.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a070/index.m3u8"
+        },
+        {
+          "id": "film_arts_hd",
+          "nombre_canal": "Film & Arts HD",
+          "url_logo": "https://i.postimg.cc/QtCMZRj3/films-arts.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a075/index.m3u8"
+        },
+        {
+          "id": "golden",
+          "nombre_canal": "Golden",
+          "url_logo": "https://i.postimg.cc/nr8MK3tf/golden.png",
+          "url_stream": "http://181.78.49.113:9999/play/a04d/index.m3u8"
+        },
+        {
+          "id": "life_time",
+          "nombre_canal": "Lifetime",
+          "url_logo": "https://i.postimg.cc/NfdBBdPG/life-time.webp",
+          "url_stream": "http://201.217.247.165:8000/play/a07l/index.m3u8"
+        },
+        {
+          "id": "multicinema",
+          "nombre_canal": "Multicinema",
+          "url_logo": "https://i.postimg.cc/s2pLDXDP/multi-cinema.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a04f/index.m3u8"
+        },
+        {
+          "id": "multipremier",
+          "nombre_canal": "Multipremier",
+          "url_logo": "https://i.postimg.cc/vHJXgsK0/multipremier.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a06o/index.m3u8"
+        },
+        {
+          "id": "paramount_hd",
+          "nombre_canal": "Paramount HD",
+          "url_logo": "https://i.postimg.cc/VkPBsFST/paramount.png",
+          "url_stream": "http://201.217.247.165:8000/play/a073/index.m3u8"
+        },
+        {
+          "id": "sony_hd",
+          "nombre_canal": "Sony HD",
+          "url_logo": "https://i.postimg.cc/Zq26gFhV/sony-channel.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a09c/index.m3u8"
+        },
+        {
+          "id": "space_hd",
+          "nombre_canal": "Space HD",
+          "url_logo": "https://i.postimg.cc/PJhvsSVz/space.png",
+          "url_stream": "http://201.217.247.165:8000/play/a071/index.m3u8"
+        },
+        {
+          "id": "star_channel_hd",
+          "nombre_canal": "Star Channel HD",
+          "url_logo": "https://i.postimg.cc/JzqLPPjC/star-channel.png",
+          "url_stream": "http://201.217.247.165:8000/play/a087/index.m3u8"
+        },
+        {
+          "id": "sony_movies_hd",
+          "nombre_canal": "Sony Movies HD",
+          "url_logo": "https://i.postimg.cc/Bnhzjyxb/sony-movies.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a09j/index.m3u8"
+        },
+        {
+          "id": "star_tve_hd",
+          "nombre_canal": "Star TVE HD",
+          "url_logo": "https://i.postimg.cc/g20SbDfW/star-tve.jpg",
+          "url_stream": "http://45.5.151.251:8000/play/a01i/index.m3u8"
+        },
+        {
+          "id": "tbs",
+          "nombre_canal": "TBS",
+          "url_logo": "https://i.postimg.cc/NG7pyStt/tbs.png",
+          "url_stream": "http://181.78.49.113:9999/play/a02e/index.m3u8"
+        },
+        {
+          "id": "tcm",
+          "nombre_canal": "TCM",
+          "url_logo": "https://i.postimg.cc/mkb3NZ4s/tcm.png",
+          "url_stream": "http://201.217.247.165:8000/play/a065/index.m3u8"
+        },
+        {
+          "id": "tl_novelas",
+          "nombre_canal": "TLNovelas",
+          "url_logo": "https://i.postimg.cc/3wxdBy49/tl-novelas.png",
+          "url_stream": "http://201.217.247.165:8000/play/a07y/index.m3u8"
+        },
+        {
+          "id": "tnt_hd",
+          "nombre_canal": "TNT HD",
+          "url_logo": "https://i.postimg.cc/25t870f8/tnt.png",
+          "url_stream": "http://201.217.247.165:8000/play/a08b/index.m3u8"
+        },
+        {
+          "id": "tnt_series_hd",
+          "nombre_canal": "TNT Series HD",
+          "url_logo": "https://i.postimg.cc/Jn3vzhKV/tnt-series.png",
+          "url_stream": "http://201.217.247.165:8000/play/a08c/index.m3u8"
+        },
+        {
+          "id": "tru_tv",
+          "nombre_canal": "Tru TV",
+          "url_logo": "https://i.postimg.cc/tC858jth/trutv.png",
+          "url_stream": "http://181.78.49.113:9999/play/a029/index.m3u8"
+        },
+        {
+          "id": "warner_hd",
+          "nombre_canal": "Warner Channel HD",
+          "url_logo": "https://i.postimg.cc/1zmNjCTG/warner-channel.png",
+          "url_stream": "http://201.217.247.165:8000/play/a09d/index.m3u8"
+        },
+        {
+          "id": "tnt_novelas_hd",
+          "nombre_canal": "TNT Novelas HD",
+          "url_logo": null,
+          "url_stream": "http://201.217.247.165:8000/play/a08e/index.m3u8"
+        },
+        {
+          "id": "pasiones",
+          "nombre_canal": "PASIONES",
+          "url_logo": null,
+          "url_stream": "http://201.217.247.165:8000/play/a0fy/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "noticias_y_variedades",
+      "nombre_categoria": "Noticias y Variedades",
+      "canales_categoria": [
+        {
+          "id": "cnn",
+          "nombre_canal": "CNN en Espaæol",
+          "url_logo": "https://i.postimg.cc/Th8cLz08/cnn.png",
+          "url_stream": "http://201.217.247.165:8000/play/a093/index.m3u8"
+        },
+        {
+          "id": "hola_tv_hd",
+          "nombre_canal": "HOLA! TV HD",
+          "url_logo": "https://i.postimg.cc/gcBcFYSt/hola-tv.png",
+          "url_stream": "http://45.5.151.251:8000/play/a02n/index.m3u8"
+        },
+        {
+          "id": "tn23",
+          "nombre_canal": "TN23",
+          "url_logo": "https://i.postimg.cc/4NZDSjZ2/tn23.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a072/index.m3u8"
+        },
+        {
+          "id": "tve",
+          "nombre_canal": "TVE",
+          "url_logo": "https://i.postimg.cc/L6nt28HJ/tve.jpg",
+          "url_stream": "http://181.13.112.203:8100/play/a072/index.m3u8"
+        },
+        {
+          "id": "tigo",
+          "nombre_canal": "TIGO",
+          "url_logo": "https://i.postimg.cc/cJ4Ykx51/tigo.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a06j/index.m3u8"
+        },
+        {
+          "id": "el_canal_de_las_estrellas",
+          "nombre_canal": "El Canal de las Estrellas",
+          "url_logo": null,
+          "url_stream": "http://201.217.247.165:8000/play/a07x/index.m3u8"
+        },
+        {
+          "id": "rai_italia",
+          "nombre_canal": "RAI Italia",
+          "url_logo": null,
+          "url_stream": "http://201.217.247.165:8000/play/a06u/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "canales_infantiles",
+      "nombre_categoria": "Canales Infantiles",
+      "canales_categoria": [
+        {
+          "id": "baby_first",
+          "nombre_canal": "Baby TV",
+          "url_logo": "https://i.postimg.cc/2jWQjQ7d/Baby-First-TV-Logo.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a06j/index.m3u8"
+        },
+        {
+          "id": "cartoon_nt_hd",
+          "nombre_canal": "Cartoon Network HD",
+          "url_logo": "https://i.postimg.cc/fbgcy5PC/Cartoon-Network-2010-logo.png",
+          "url_stream": "http://201.217.247.165:8000/play/a083/index.m3u8"
+        },
+        {
+          "id": "cartoonito",
+          "nombre_canal": "Cartoonito",
+          "url_logo": "https://i.postimg.cc/pXDJCf9V/unnamed.png",
+          "url_stream": "http://45.5.151.251:8000/play/a00u/index.m3u8"
+        },
+        {
+          "id": "discovery_kids",
+          "nombre_canal": "Discovery Kids",
+          "url_logo": "https://i.postimg.cc/1XFcL6JH/2009-2013.png",
+          "url_stream": "http://201.217.247.165:8000/play/a07r/index.m3u8"
+        },
+        {
+          "id": "disney_hd",
+          "nombre_canal": "Disney Channel HD",
+          "url_logo": "https://i.postimg.cc/j55frNdf/2010-Disney-Channel-logo-svg.png",
+          "url_stream": "http://201.217.247.165:8000/play/a06w/index.m3u8"
+        },
+        {
+          "id": "disney_jr",
+          "nombre_canal": "Disney Junior",
+          "url_logo": "https://i.postimg.cc/tCLNtrRM/channels4-profile.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a08x/index.m3u8"
+        },
+        {
+          "id": "nick_jr",
+          "nombre_canal": "Nick Jr",
+          "url_logo": "https://i.postimg.cc/GtgqCdCL/Nick-Jr-logo-2023-outline.png",
+          "url_stream": "http://201.217.247.165:8000/play/a07s/index.m3u8"
+        },
+        {
+          "id": "nickelodeon",
+          "nombre_canal": "Nickelodeon",
+          "url_logo": "https://i.postimg.cc/90LNQyGj/ab6761610000517448c209065ea0afd328c8d43e.jpg",
+          "url_stream": "http://201.217.247.165:8000/play/a08y/index.m3u8"
+        },
+        {
+          "id": "semillitas",
+          "nombre_canal": "Semillitas",
+          "url_logo": "https://i.postimg.cc/g2QQhy1z/SEMILLITAS-SQUARE-JPG.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a028/index.m3u8"
+        },
+        {
+          "id": "teen_nick_hd",
+          "nombre_canal": "Teen Nick HD",
+          "url_logo": "https://i.postimg.cc/Gh3WnmkC/Teen-Nick-2023-Outlined-Logo.png",
+          "url_stream": "http://45.5.151.251:8000/play/a03a/index.m3u8"
+        },
+        {
+          "id": "tooncast",
+          "nombre_canal": "Tooncast",
+          "url_logo": "https://i.postimg.cc/NFDZ23vS/cambiosprogramaci-ntooncasttvlaint.jpg",
+          "url_stream": "http://45.5.151.251:8000/play/a00u/index.m3u8"
+        },
+        {
+          "id": "adult_swim_hd",
+          "nombre_canal": "Adult swim HD",
+          "url_logo": null,
+          "url_stream": "http://201.217.247.165:8000/play/a08d/index.m3u8"
+        },
+        {
+          "id": "pakapaka",
+          "nombre_canal": "Pakapaka",
+          "url_logo": null,
+          "url_stream": "http://201.217.247.165:8000/play/a05t/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "musica",
+      "nombre_categoria": "Música",
+      "canales_categoria": [
+        {
+          "id": "banda_max",
+          "nombre_canal": "BANDA MAX",
+          "url_logo": "https://i.postimg.cc/tCjsmRs0/bandamax.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a07d/index.m3u8"
+        },
+        {
+          "id": "claro_musica",
+          "nombre_canal": "Claro Musica",
+          "url_logo": "https://i.postimg.cc/4xMZqwWK/claro-musica.png",
+          "url_stream": "http://181.78.49.113:9999/play/a04a/index.m3u8"
+        },
+        {
+          "id": "concert_channel",
+          "nombre_canal": "Concert Channel",
+          "url_logo": "https://i.postimg.cc/bNBKwrkW/concert-channel.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a06l/index.m3u8"
+        },
+        {
+          "id": "exa_tv",
+          "nombre_canal": "Exa TV",
+          "url_logo": "https://i.postimg.cc/kgShMcnR/exatv.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a05a/index.m3u8"
+        },
+        {
+          "id": "htv",
+          "nombre_canal": "HTV",
+          "url_logo": "https://i.postimg.cc/Kvk0QN3p/htv.png",
+          "url_stream": "http://201.217.247.165:8000/play/a06t/index.m3u8"
+        },
+        {
+          "id": "mtv",
+          "nombre_canal": "MTV",
+          "url_logo": "https://i.postimg.cc/LXQV3Y9M/mtv.png",
+          "url_stream": "http://201.217.247.165:8000/play/a06r/index.m3u8"
+        },
+        {
+          "id": "mtv_00s",
+          "nombre_canal": "MTV×00",
+          "url_logo": "https://i.postimg.cc/LXQV3Y9M/mtv.png",
+          "url_stream": "http://201.217.247.165:8000/play/a092/index.m3u8"
+        },
+        {
+          "id": "mtv_80s",
+          "nombre_canal": "MTV 80s",
+          "url_logo": "https://i.postimg.cc/LXQV3Y9M/mtv.png",
+          "url_stream": "http://181.78.49.113:9999/play/a02j/index.m3u8"
+        },
+        {
+          "id": "mtv_hits",
+          "nombre_canal": "MTV Hits",
+          "url_logo": "https://i.postimg.cc/LXQV3Y9M/mtv.png",
+          "url_stream": "http://181.78.49.113:9999/play/a02i/index.m3u8"
+        },
+        {
+          "id": "mtv_sim_hd",
+          "nombre_canal": "MTV SIM HD",
+          "url_logo": "https://i.postimg.cc/LXQV3Y9M/mtv.png",
+          "url_stream": "http://181.78.49.113:9999/play/a05q/index.m3u8"
+        },
+        {
+          "id": "quiero_musica",
+          "nombre_canal": "Quiero Musica",
+          "url_logo": null,
+          "url_stream": "http://201.217.247.165:8000/play/a06s/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "canales_regionales",
+      "nombre_categoria": "Canales Regionales",
+      "canales_categoria": [
+        {
+          "id": "repretel_11",
+          "nombre_canal": "11 - Repretel",
+          "url_logo": "https://i.postimg.cc/yxXcrDBd/repretel-11.png",
+          "url_stream": "http://181.78.49.113:9999/play/a03v/index.m3u8"
+        },
+        {
+          "id": "repretel_4",
+          "nombre_canal": "4 Repretel",
+          "url_logo": "https://i.postimg.cc/tJyVP9PH/repretel-4.png",
+          "url_stream": "http://181.78.49.113:9999/play/a04w/index.m3u8"
+        },
+        {
+          "id": "repretel_6",
+          "nombre_canal": "6 - Repretel",
+          "url_logo": "https://i.postimg.cc/90Wr0J5m/repretel-6.png",
+          "url_stream": "http://181.78.49.113:9999/play/a03u/index.m3u8"
+        },
+        {
+          "id": "antena_7_rd",
+          "nombre_canal": "Antena 7- RD",
+          "url_logo": "https://i.postimg.cc/pTvdcqdf/antena-7.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a01x/index.m3u8"
+        },
+        {
+          "id": "az_click_hd",
+          "nombre_canal": "AZ click HD",
+          "url_logo": "https://i.postimg.cc/rp1V4x9K/azclic.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a039/index.m3u8"
+        },
+        {
+          "id": "azteca_7",
+          "nombre_canal": "AZTECA 7",
+          "url_logo": "https://i.postimg.cc/0jQPh31w/azteca-7.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a061/index.m3u8"
+        },
+        {
+          "id": "azcorazon",
+          "nombre_canal": "Azcorazon",
+          "url_logo": "https://i.postimg.cc/QM3sjVrs/azcorazon.png",
+          "url_stream": "http://181.78.49.113:9999/play/a02b/index.m3u8"
+        },
+        {
+          "id": "azmundo",
+          "nombre_canal": "Azmundo",
+          "url_logo": "https://i.postimg.cc/X7B0F9j4/azmundo.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a04y/index.m3u8"
+        },
+        {
+          "id": "canal_13_ni",
+          "nombre_canal": "CANAL 13 - NI",
+          "url_logo": "https://i.postimg.cc/fRwnPp7T/canal13ni.png",
+          "url_stream": "http://181.78.49.113:9999/play/a03p/index.m3u8"
+        },
+        {
+          "id": "canal_22_san_marcos",
+          "nombre_canal": "CANAL 22 SAN MARCOS",
+          "url_logo": "https://i.postimg.cc/NfFPrtxX/canal-22.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a07k/index.m3u8"
+        },
+        {
+          "id": "canal_27",
+          "nombre_canal": "CANAL 27",
+          "url_logo": "https://i.postimg.cc/wjdbvGw8/canal-27.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a07h/index.m3u8"
+        },
+        {
+          "id": "cdn2_rd",
+          "nombre_canal": "CDN2- RD",
+          "url_logo": "https://i.postimg.cc/PrnMz8Y1/cn2.png",
+          "url_stream": "http://181.78.49.113:9999/play/a03m/index.m3u8"
+        },
+        {
+          "id": "cdn37_rd",
+          "nombre_canal": "CDN37 - RD",
+          "url_logo": "https://i.postimg.cc/xdLfmh2v/cdn.png",
+          "url_stream": "http://181.78.49.113:9999/play/a04v/index.m3u8"
+        },
+        {
+          "id": "certv",
+          "nombre_canal": "CERTV",
+          "url_logo": "https://i.postimg.cc/k5LT0Y6p/rtvd.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a05y/index.m3u8"
+        },
+        {
+          "id": "canal_11_gua",
+          "nombre_canal": "Canal 11 - GUA",
+          "url_logo": "https://i.postimg.cc/dVykWWF1/canal-11-ni.png",
+          "url_stream": "http://181.78.49.113:9999/play/a03f/index.m3u8"
+        },
+        {
+          "id": "canal_11_hon",
+          "nombre_canal": "Canal 11 - HON",
+          "url_logo": "https://i.postimg.cc/Fz6zpSn3/canal-11-ho.png",
+          "url_stream": "http://181.78.49.113:9999/play/a01v/index.m3u8"
+        },
+        {
+          "id": "canal_13_gua",
+          "nombre_canal": "Canal 13-GUA",
+          "url_logo": "https://i.postimg.cc/rp9pb3P8/canal-13-gua.png",
+          "url_stream": "http://181.78.49.113:9999/play/a03e/index.m3u8"
+        },
+        {
+          "id": "canal_14_nic",
+          "nombre_canal": "Canal 14 - NIC",
+          "url_logo": "https://i.postimg.cc/fRzWdBbp/canal-14.png",
+          "url_stream": "http://181.78.49.113:9999/play/a03k/index.m3u8"
+        },
+        {
+          "id": "canal_19_esa",
+          "nombre_canal": "Canal 19 ESA",
+          "url_logo": "https://i.postimg.cc/1Xs2d7bZ/canal-19.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a03x/index.m3u8"
+        },
+        {
+          "id": "canal_2_esa",
+          "nombre_canal": "Canal 2 - ESA",
+          "url_logo": "https://i.postimg.cc/xTFpGdjQ/canal-2.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a04o/index.m3u8"
+        },
+        {
+          "id": "canal_2_nic",
+          "nombre_canal": "Canal 2 - NIC",
+          "url_logo": "https://i.postimg.cc/85z1X244/canal-2-nic-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a04r/index.m3u8"
+        },
+        {
+          "id": "canal_3_gua",
+          "nombre_canal": "Canal 3 - GUA",
+          "url_logo": "https://i.postimg.cc/C5RkwS3C/canal-3-gua.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a04m/index.m3u8"
+        },
+        {
+          "id": "canal_3_telesistemas_hnd",
+          "nombre_canal": "Canal 3 Telesistemas HND",
+          "url_logo": "https://i.postimg.cc/MKjV4Zbq/telesistemas.png",
+          "url_stream": "http://181.78.49.113:9999/play/a068/index.m3u8"
+        },
+        {
+          "id": "canal_4_nic",
+          "nombre_canal": "Canal 4 - NIC",
+          "url_logo": "https://i.postimg.cc/QdJb4xhV/canal-4-ni.jpg",
+          "url_stream": "http://181.78.49.113:9999/play/a063/index.m3u8"
+        },
+        {
+          "id": "canal_5_hon",
+          "nombre_canal": "Canal 5 - HON",
+          "url_logo": "https://i.postimg.cc/d1t8T4c9/canal-5-hon-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a04p/index.m3u8"
+        },
+        {
+          "id": "canal_6_esa",
+          "nombre_canal": "Canal 6 - ESA",
+          "url_logo": "https://i.postimg.cc/9fwQSXH2/canal-6-esa-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a03g/index.m3u8"
+        },
+        {
+          "id": "canal_7_gua",
+          "nombre_canal": "Canal 7 - GUA",
+          "url_logo": "https://i.postimg.cc/xTHg75Gk/canal-7-gua-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a04l/index.m3u8"
+        },
+        {
+          "id": "canal_antigua_gua",
+          "nombre_canal": "Canal Antigua - GUA",
+          "url_logo": "https://i.postimg.cc/tJn4hVwG/canal-antigua-gua-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a04j/index.m3u8"
+        },
+        {
+          "id": "canal_azteca_gua",
+          "nombre_canal": "Canal Azteca - GUA",
+          "url_logo": "https://i.postimg.cc/C1fJ6X0R/canal-azteca-gua-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a04k/index.m3u8"
+        },
+        {
+          "id": "canal_claro",
+          "nombre_canal": "Canal Claro",
+          "url_logo": "https://i.postimg.cc/85z1X244/canal-claro-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a01t/index.m3u8"
+        },
+        {
+          "id": "canal_claro_hd",
+          "nombre_canal": "Canal Claro HD",
+          "url_logo": "https://i.postimg.cc/85z1X244/canal-claro-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a01k/index.m3u8"
+        },
+        {
+          "id": "canal_vtv_hnd",
+          "nombre_canal": "Canal VTV HND",
+          "url_logo": "https://i.postimg.cc/Wb04f76N/canal-vtv-hnd-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a069/index.m3u8"
+        },
+        {
+          "id": "color_vision_9_rd",
+          "nombre_canal": "Color Vision 9 - RD",
+          "url_logo": "https://i.postimg.cc/L83cRzYt/color-vision-9-rd-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a04u/index.m3u8"
+        },
+        {
+          "id": "digital_15_rd",
+          "nombre_canal": "Digital 15 - RD",
+          "url_logo": "https://i.postimg.cc/NfK72Vv4/digital-15-rd-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a03l/index.m3u8"
+        },
+        {
+          "id": "estrellas_mx",
+          "nombre_canal": "ESTRELLAS MX",
+          "url_logo": "https://i.postimg.cc/d1t8T4c9/estrellas-mx-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a07w/index.m3u8"
+        },
+        {
+          "id": "guatevision_gua",
+          "nombre_canal": "Guatevision - GUA",
+          "url_logo": "https://i.postimg.cc/9fwQSXH2/guatevision-gua-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a01u/index.m3u8"
+        },
+        {
+          "id": "hch_hon",
+          "nombre_canal": "HCH- HON",
+          "url_logo": "https://i.postimg.cc/xTHg75Gk/hch-hon-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a022/index.m3u8"
+        },
+        {
+          "id": "nicarao_tv",
+          "nombre_canal": "Nicarao TV",
+          "url_logo": "https://i.postimg.cc/tJn4hVwG/nicarao-tv-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a027/index.m3u8"
+        },
+        {
+          "id": "rcn_gua",
+          "nombre_canal": "RCN - GUA",
+          "url_logo": "https://i.postimg.cc/C1fJ6X0R/rcn-gua-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a062/index.m3u8"
+        },
+        {
+          "id": "rcn_novelas",
+          "nombre_canal": "RCN Novelas",
+          "url_logo": "https://i.postimg.cc/85z1X244/rcn-novelas-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a040/index.m3u8"
+        },
+        {
+          "id": "tele_antillas_rd",
+          "nombre_canal": "Tele Antillas - RD",
+          "url_logo": "https://i.postimg.cc/Wb04f76N/tele-antillas-rd-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a01w/index.m3u8"
+        },
+        {
+          "id": "telemicro_rd",
+          "nombre_canal": "Telemicro - RD",
+          "url_logo": "https://i.postimg.cc/L83cRzYt/telemicro-rd-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a04t/index.m3u8"
+        },
+        {
+          "id": "telecentro_rd",
+          "nombre_canal": "Telecentro - RD",
+          "url_logo": "https://i.postimg.cc/NfK72Vv4/telecentro-rd-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a03q/index.m3u8"
+        },
+        {
+          "id": "telemundo",
+          "nombre_canal": "TELEMUNDO",
+          "url_logo": "https://i.postimg.cc/d1t8T4c9/telemundo-logo.png",
+          "url_stream": "http://201.217.247.165:8000/play/a0fw/index.m3u8"
+        },
+        {
+          "id": "telesistema_rd",
+          "nombre_canal": "Telesistema RD",
+          "url_logo": "https://i.postimg.cc/9fwQSXH2/telesistema-rd-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a01y/index.m3u8"
+        },
+        {
+          "id": "teleuniverso_rd",
+          "nombre_canal": "Teleuniverso - RD",
+          "url_logo": "https://i.postimg.cc/xTHg75Gk/teleuniverso-rd-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a03n/index.m3u8"
+        },
+        {
+          "id": "televida_rd",
+          "nombre_canal": "Televida RD",
+          "url_logo": "https://i.postimg.cc/tJn4hVwG/televida-rd-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a01b/index.m3u8"
+        },
+        {
+          "id": "univision_hd",
+          "nombre_canal": "Univision HD",
+          "url_logo": "https://i.postimg.cc/C1fJ6X0R/univision-hd-logo.png",
+          "url_stream": "http://45.5.151.251:8000/play/a02y/index.m3u8"
+        },
+        {
+          "id": "vea_canal",
+          "nombre_canal": "VEA CANAL",
+          "url_logo": "https://i.postimg.cc/85z1X244/vea-canal-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a05x/index.m3u8"
+        },
+        {
+          "id": "vtv_canal_35_esa",
+          "nombre_canal": "VTV Canal 35 ESA",
+          "url_logo": "https://i.postimg.cc/Wb04f76N/vtv-canal-35-esa-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a03w/index.m3u8"
+        },
+        {
+          "id": "lapacho",
+          "nombre_canal": "LAPACHO",
+          "url_logo": null,
+          "url_stream": "http://201.217.246.177:8000/play/a09u/index.m3u8"
+        },
+        {
+          "id": "snt",
+          "nombre_canal": "SNT",
+          "url_logo": null,
+          "url_stream": "http://201.217.246.177:8000/play/a0af/index.m3u8"
+        },
+        {
+          "id": "somos_uno",
+          "nombre_canal": "Somos Uno",
+          "url_logo": null,
+          "url_stream": "http://201.217.247.165:8000/play/a0g0/index.m3u8"
+        },
+        {
+          "id": "t5_satelital",
+          "nombre_canal": "T5 SATELITAL",
+          "url_logo": null,
+          "url_stream": "http://201.217.247.165:8000/play/a0fm/index.m3u8"
+        },
+        {
+          "id": "canal_8_san_cosme",
+          "nombre_canal": "canal 8 san cosme",
+          "url_logo": null,
+          "url_stream": "http://201.217.246.177:8000/play/a0ac/index.m3u8"
+        },
+        {
+          "id": "telefuturo",
+          "nombre_canal": "telefuturo",
+          "url_logo": null,
+          "url_stream": "http://201.217.246.177:8000/play/a09y/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "religion",
+      "nombre_categoria": "Religión",
+      "canales_categoria": [
+        {
+          "id": "ewtn",
+          "nombre_canal": "EWTN",
+          "url_logo": "https://i.postimg.cc/L83cRzYt/ewtn-logo.png",
+          "url_stream": "http://45.5.151.251:8000/play/a030/index.m3u8"
+        },
+        {
+          "id": "la_voz_de_maria",
+          "nombre_canal": "La voz de Maria",
+          "url_logo": "https://i.postimg.cc/NfK72Vv4/la-voz-de-maria-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a06i/index.m3u8"
+        },
+        {
+          "id": "peniel_fbamiliar",
+          "nombre_canal": "PENIEL FBAMILIAR",
+          "url_logo": "https://i.postimg.cc/d1t8T4c9/peniel-fbaliliar-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a07l/index.m3u8"
+        },
+        {
+          "id": "rhema_tv",
+          "nombre_canal": "RHEMA TV",
+          "url_logo": "https://i.postimg.cc/9fwQSXH2/rhema-tv-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a06u/index.m3u8"
+        },
+        {
+          "id": "sembrador",
+          "nombre_canal": "Sembrador",
+          "url_logo": "https://i.postimg.cc/xTHg75Gk/sembrador-logo.png",
+          "url_stream": "http://181.78.49.113:9999/play/a04g/index.m3u8"
+        },
+        {
+          "id": "tbn_enlace",
+          "nombre_canal": "ENLACE",
+          "url_logo": "https://i.postimg.cc/tJn4hVwG/tbn-enlace-logo.png",
+          "url_stream": "http://201.217.247.165:8000/play/a0f8/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "adultos",
+      "nombre_categoria": "Adultos",
+      "canales_categoria": [
+        {
+          "id": "venus",
+          "nombre_canal": "Venus",
+          "url_logo": "https://i.postimg.cc/BnXgHmm7/venus-capa.jpg",
+          "url_stream": "http://181.13.112.203:8100/play/a033/index.m3u8"
+        },
+        {
+          "id": "playboy",
+          "nombre_canal": "Playboy",
+          "url_logo": "https://i.postimg.cc/85BBN9Cc/images.png",
+          "url_stream": "http://181.13.112.203:8100/play/a032/index.m3u8"
+        },
+        {
+          "id": "sextreme",
+          "nombre_canal": "Sextreme",
+          "url_logo": "https://i.postimg.cc/GtXFsDG1/OM04E.jpg",
+          "url_stream": "http://181.13.112.203:8100/play/a034/index.m3u8"
+        }
+      ]
+    }
+  ]
+}
